@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "chibi-robo-gamecube-toolkit",
+  "name": "Chibi-Robo! Plug Into Adventure! Co-op Kit",
+  "system": "GameCube",
+  "edition": "USA v1.0",
+  "mode": "2-4 players complete cleaning tasks together",
+  "requirements": "Chibi-Robo! Plug Into Adventure! USA v1.0 ROM, GameCube emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/chibi-robo-gamecube-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
